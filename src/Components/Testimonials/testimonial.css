@@ -1,0 +1,278 @@
+/* testimonial.css */
+.ts-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f9fbfd;
+  font-family: "Inter", sans-serif;
+  position: relative;
+}
+
+.ts-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.ts-subheading {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 40px;
+}
+
+.ts-slider-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+.ts-swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.ts-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  height: 60%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin: 10px 0;
+}
+
+.ts-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.ts-card-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px;
+  height: 100%;
+  min-height: 350px;
+}
+
+.ts-quote {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 16px;
+  opacity: 0.6;
+}
+
+.ts-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #374151;
+  flex-grow: 1;
+  margin-bottom: 25px;
+  text-align: left;
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ts-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.ts-user-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+.ts-username {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 1.1rem;
+}
+
+/* Custom Swiper Navigation */
+.ts-swiper-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  background: #fff;
+  border: 2px solid #e5e7eb;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+  color: #374151;
+}
+
+.ts-swiper-button:hover {
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+.ts-swiper-button-prev {
+  left: 0;
+}
+
+.ts-swiper-button-next {
+  right: 0;
+}
+
+.ts-swiper-button.swiper-button-disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.ts-swiper-button.swiper-button-disabled:hover {
+  background: #fff;
+  color: #374151;
+  border-color: #e5e7eb;
+}
+
+/* Custom Pagination */
+.ts-swiper-pagination {
+  position: relative;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.ts-swiper-pagination .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: #d1d5db;
+  opacity: 1;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ts-swiper-pagination .swiper-pagination-bullet-active {
+  background: #3b82f6;
+  transform: scale(1.2);
+}
+
+/* Swiper Slide Styles */
+.swiper-slide {
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .ts-slider-container {
+    padding: 0 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ts-slider-container {
+    padding: 0 40px;
+  }
+  
+  .ts-swiper-button {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  
+  .ts-heading {
+    font-size: 1.8rem;
+  }
+  
+  .ts-card-inner {
+    padding: 25px;
+    min-height: 320px;
+  }
+  
+  .ts-text {
+    -webkit-line-clamp: 5;
+  }
+}
+
+@media (max-width: 640px) {
+  .ts-slider-container {
+    padding: 0 35px;
+  }
+  
+  .ts-swiper-button {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+  
+  .ts-heading {
+    font-size: 1.6rem;
+  }
+  
+  .ts-card-inner {
+    padding: 20px;
+    min-height: 300px;
+  }
+  
+  .ts-text {
+    -webkit-line-clamp: 4;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ts-section {
+    padding: 40px 15px;
+  }
+  
+  .ts-slider-container {
+    padding: 0 30px;
+  }
+  
+  .ts-swiper-button {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+  
+  .ts-card-inner {
+    padding: 18px;
+    min-height: 280px;
+  }
+  
+  .ts-text {
+    -webkit-line-clamp: 4;
+    font-size: 0.9rem;
+  }
+  
+  .ts-user-img {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .ts-username {
+    font-size: 1rem;
+  }
+}
+
+/* Smooth transitions */
+.ts-swiper {
+  transition: opacity 0.3s ease;
+}
+
+/* Focus styles for accessibility */
+.ts-swiper-button:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}

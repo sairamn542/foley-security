@@ -1,0 +1,10 @@
+.scroll-top {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress-arrow {
+  transition: stroke-dashoffset 0.3s ease;
+}

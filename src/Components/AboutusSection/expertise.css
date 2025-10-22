@@ -1,0 +1,133 @@
+/* expertise.css */
+
+/* Section styling */
+.expertise-section {
+  padding: 20px 75px 20px 60px;
+  background: #f9f9f9;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.expertise-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.expertise-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.expertise-subtitle {
+  font-size: 18px;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Grid */
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.expertise-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 25px 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.expertise-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Icon with circle background */
+.card-icon {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 20px auto;
+
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: background 0.3s;
+}
+
+.card-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.expertise-card:hover .card-icon {
+  background: #c7d2fe; /* slightly darker on hover */
+}
+
+/* Card Title */
+.card-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+/* Card Description */
+.card-desc {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .expertise-title {
+    font-size: 28px;
+  }
+  .expertise-subtitle {
+    font-size: 16px;
+  }
+  .card-title {
+    font-size: 20px;
+  }
+  .card-desc {
+    font-size: 15px;
+  }
+  .card-icon {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+@media (max-width: 480px) {
+  .expertise-section {
+    padding: 50px 15px;
+  }
+  .expertise-grid {
+    gap: 20px;
+  }
+  .card-icon {
+    width: 80px;
+    height: 80px;
+  }
+  .card-icon img {
+    width: 60%;
+    height: 60%;
+  }
+}

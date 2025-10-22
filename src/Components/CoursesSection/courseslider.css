@@ -1,0 +1,208 @@
+/* Scoped only to CustomSlider using cs- prefix */
+.cs-slider-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cs-slider-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cs-slider-title {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.cs-slider-subtitle {
+    font-size: 1rem;
+    color: #7f8c8d;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Slider Container */
+.cs-slider-container {
+    position: relative;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 10px 40px;
+}
+
+.cs-slider-wrapper {
+    overflow: hidden;
+}
+
+.cs-slider-track {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+    min-height: 280px;
+}
+
+.cs-slider-slide {
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+/* Course Card */
+.cs-course-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #f0f0f0;
+    min-height: 250px;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.cs-course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cs-course-image-container {
+    height: 160px;
+    overflow: hidden;
+    position: relative;
+    background: #fff;
+}
+
+.cs-course-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+.cs-course-card:hover .cs-course-image {
+    transform: scale(1.08);
+}
+
+.cs-course-content {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.cs-course-name {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin: 0;
+    font-weight: 600;
+    text-align: center;
+}
+
+.cs-course-price {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #27ae60;
+    text-align: center;
+    margin: 0;
+}
+
+.cs-add-to-cart-button {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.85rem;
+    width: 100%;
+}
+
+.cs-add-to-cart-button:hover {
+    background: linear-gradient(135deg, #2980b9, #21618c);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(52, 152, 219, 0.3);
+}
+
+/* Slider Arrows */
+.cs-slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+    color: #2c3e50;
+}
+
+.cs-slider-arrow:hover {
+    background: white;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+    transform: translateY(-50%) scale(1.05);
+}
+
+.cs-slider-arrow-prev {
+    left: 5px;
+}
+
+.cs-slider-arrow-next {
+    right: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .cs-slider-title {
+        font-size: 1.8rem;
+    }
+    .cs-course-image-container { height: 120px; }
+}
+@media (max-width: 768px) {
+    .cs-slider-title { font-size: 1.6rem; }
+    .cs-course-name { font-size: 1rem; }
+}
+@media (max-width: 480px) {
+    .cs-slider-title { font-size: 1.4rem; }
+    .cs-course-name { font-size: 0.9rem; }
+}
+.cs-course-duration {
+    font-size: 0.95rem;
+    color: #34495e;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.cs-course-price-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.cs-course-price-main {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #27ae60;
+}
+
+.cs-course-price-detail {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    margin-top: 2px;
+    text-align: center;
+}

@@ -1,0 +1,163 @@
+.footer {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-family: "Arial", sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-section {
+  text-align: left;
+}
+.footer-section h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  position: relative;
+  text-align: left;
+}
+
+.footer-section h3::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #00aaff 0%, rgba(0, 0, 0, 0) 100%);
+  margin-top: 8px;
+}
+
+.footer-section p,
+.footer-section li {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+  cursor: pointer;
+  transition: color 0.3s;
+  text-align: left;
+}
+
+.footer-section ul li::before {
+  content: "\203A";
+  position: absolute;
+  left: 0;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.footer-section ul li:hover {
+  color: #00aaff;
+}
+
+.logo img {
+  max-width: 190px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.footer-contact p {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+.footer-contact p svg {
+  font-size: 27px;
+}
+
+.recent-posts .post {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.recent-posts .post img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.recent-posts .title {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.recent-posts .date {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #ccc;
+}
+
+.footer-bottom {
+  background-color: #00aaff;
+  color: white;
+  padding: 15px 0;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  text-align: center;
+}
+.footer-bottom .footer-images a {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+.contact-right select {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s;
+  background-color: #fff;
+  appearance: none;          /* remove default arrow */
+  -webkit-appearance: none;  /* Safari */
+  -moz-appearance: none;     /* Firefox */
+}
+
+/* Match focus with inputs */
+.contact-right select:focus {
+  border: 2px solid #00aaff;
+}
+
+/* Optional: Add a custom arrow */
+/* .contact-right select {
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3csvg%20width%3d%22292%22%20height%3d%22292%22%20viewBox%3d%220%200%20292%20292%22%20xmlns%3d%22http%3a//www.w3.org/2000/svg%22%3e%3cpath%20d%3d%22M287%2069c0%205-2%209-5%2012l-128%20128c-3%203-7%205-12%205s-9-2-12-5L10%2081c-3-3-5-7-5-12%200-10%208-18%2018-18h246c10%200%2018%208%2018%2018z%22%20fill%3d%22%2300aaff%22/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px 16px;
+} */
+@media (max-width: 600px) {
+  .footer-section h3 {
+    font-size: 16px;
+  }
+
+  .footer-section p,
+  .footer-section li {
+    font-size: 13px;
+  }
+
+  .logo img {
+    max-width: 130px;
+  }
+}

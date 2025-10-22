@@ -1,0 +1,375 @@
+.marquee {
+    background: #00aaff;
+    /* sky blue strip */
+    color: white;
+    padding: 8px 0;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+    z-index: 300;
+}
+
+.marquee span {
+    display: inline-block;
+    white-space: nowrap;
+    animation: marquee 12s linear infinite;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 60px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    font-family: Arial, sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 200;
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-btn {
+    background-color: #00aaff;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+.logo-btn2 {
+    background-color: #00aaff;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    margin-right: 10px;
+
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+    line-height: 1.6;
+    border-left: 1px solid #E5DBDB;
+    border-right: 1px solid #E5DBDB;
+    padding: 0 15px;
+}
+
+.contact-info span {
+    color: #000000;
+    font-size: 13px;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+}
+
+.contact-info div {
+    color: #000000;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 54px;
+}
+.header-img {
+    width: 100px;
+    height: 80px;
+    cursor: pointer;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+}
+.header-cart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-cart .cart-logo {
+    margin-top: 3px;
+    position: relative;
+    font-size: 30px;
+    color: #00aaff;
+    position: relative;
+    cursor: pointer;
+}
+
+.header-cart .count {
+    position: absolute;
+    top: -7px;      
+    right: -10px;   
+    background-color: #ff3b30;  /* red badge */
+    color: #fff;    
+    border-radius: 50%;          /* ensures a circle */
+    width: 20px;                  /* fixed width */
+    height: 20px;                 /* fixed height */
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    background-color: #00aaff;
+    bottom: -4px; 
+    height: 2px;
+    /* bottom: 0; */
+    width: 0;
+    left:0;
+    transition: all 0.3s ease-in-out;
+    /* margin-top: 10px; */
+}
+.nav-links a:hover::after {
+    width: 90%; /* expand underline on hover */
+}
+
+.person {
+    height: 25px;
+    width: 25px;
+}
+
+.cart-icon {
+    font-size: 30px;
+    color: #5c6bc0;
+    cursor: pointer;
+}
+
+.cart-container {
+    position: relative;
+}
+
+.cart-container span {
+    position: absolute;
+    top: -10px;
+    right: -5px;
+    background-color: rgb(30, 46, 50);
+    color: white;
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 10px;
+}
+
+.cart-container .mob-cart-length {
+    display: none;
+}
+
+.wishlist-container {
+    position: relative;
+}
+
+.wishlist-container span {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: rgb(30, 46, 50);
+    color: white;
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 10px;
+}
+
+.wishlist-icon {
+    font-size: 26px;
+    color: #5c6bc0;
+    cursor: pointer;
+}
+
+.mobile-only {
+    display: none;
+}
+
+.bars {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -290px;
+    width: 250px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    transition: left 0.3s ease-in-out;
+    z-index: 1000;
+    padding: 20px;
+    margin-top: 95px;
+}
+
+.sidebar.open {
+    left: 0;
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.close-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.sidebar-contact {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.sidebar-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 900;
+}
+/* 
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .contact-info {
+        display: none;
+    }
+
+    .mobile-only {
+        display: block;
+    }
+
+    .header {
+        padding: 10px 20px;
+    }
+
+    .cart-container .mob-cart-length {
+        display: block;
+    }
+
+    .bars {
+        display: block;
+    }
+} */
+ @media (max-width: 1024px) {
+  .header {
+    padding: 10px 30px;
+  }
+  .nav-links {
+    gap: 25px;
+  }
+  .header-img {
+    width: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .bars {
+    display: block;
+    font-size: 26px;
+  }
+  .header {
+    padding: 10px 20px;
+  }
+  .header-img {
+    width: 130px;
+  }
+  .logo-btn2 {
+    font-size: 14px;
+    padding: 7px 14px;
+  }
+  .sidebar {
+    margin-top: 112px;
+    width: 230px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 8px 15px;
+  }
+  .header-img {
+    width: 110px;
+  }
+  .header-cart {
+    gap: 12px;
+  }
+  .logo-btn2 {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+  .header-cart .cart-logo {
+    font-size: 26px;
+  }
+  .header-cart .count {
+    width: 16px;
+    height: 16px;
+    font-size: 10px;
+    top: -5px;
+    right: -8px;
+  }
+  .sidebar {
+    width: 200px;
+  }
+}
