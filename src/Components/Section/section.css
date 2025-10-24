@@ -1,46 +1,74 @@
 .main-section {
-  position: relative;
+  width: 100%;
+  min-height: 100vh;
   display: flex;
-  align-items: center;
   justify-content: center;
-  width: 100vw;
-  height: 365px;
+  align-items: center;
+  position: relative;
   overflow: hidden;
-  /* color: white; */
 }
 
 .section-image {
-  position: absolute;
-  top: 0;
-  left: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain; /* 👈 shows the full image without cropping */
+  object-fit: cover;
   object-position: center;
 }
 
 .section-content {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   text-align: center;
-  padding: 20px;
+  color: white;
+}
+@media (max-width: 1024px) {
+  .main-section {
+    min-height: 80vh;
+  }
+  
+  
 }
 
-/* Optional overlay for better text readability */
-.main-section::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.4);
-  z-index: 0;
-}
-
-/* Responsive adjustment */
+/* Mobile devices */
 @media (max-width: 768px) {
   .main-section {
-    height: 80vh;
+    min-height: 70vh;
+    height: 70vh; /* Fixed height for mobile */
+  }
+  
+  .section-image {
+    object-position: center center; /* Ensure best part of image is visible */
+  }
+  
+  
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+  .main-section {
+    min-height: 60vh;
+    height: 60vh;
+  }
+  
+  
+}
+
+/* Large desktop screens */
+@media (min-width: 1440px) {
+  .main-section {
+    min-height: 100vh;
+  }
+  
+  .section-content {
+    max-width: 1200px; /* Prevent content from getting too wide */
+    margin: 0 auto;
+  }
+}
+
+/* Landscape mode on mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .main-section {
+    min-height: 100vh;
+    height: 100vh;
   }
 }
